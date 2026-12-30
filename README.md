@@ -1,4 +1,4 @@
-# How new to aging biology are the targets of an in silico drug pipeline?
+# How new to aging biology are the targets of the Insilico Medicine pipeline?
 
 Yitzchak Shmalo
 
